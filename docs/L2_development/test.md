@@ -2,7 +2,7 @@
 
 ## テスト戦略
 
-- Python は pytest を使う。`backend/pytest.ini:1-4` が `testpaths = tests`、`pythonpath = .`、`addopts = -n auto` を定義する(issue #88 で `backend/` ディレクトリへ移動。`pythonpath = .` は `backend/` 起点のまま機能するため内容変更なし。`addopts = -n auto` は issue #322 で追加し、`pytest-xdist` によりテストを CPU コア数だけのワーカーへ分散する)。CI は存在しないためローカル実行が保証手段である。
+- Python は pytest を使う。`backend/pytest.ini:1-4` が `testpaths = tests`、`pythonpath = .`、`addopts = -n auto` を定義する(issue #88 で `backend/` ディレクトリへ移動。`pythonpath = .` は `backend/` 起点のまま機能するため内容変更なし。`addopts = -n auto` は issue #322 で追加し、`pytest-xdist` によりテストを CPU コア数だけのワーカーへ分散する)。pytest は PR のゲートに未登録のためローカルで実行する。
 - `nuts_calc_tex.py` は純 Python の生成関数に加え、`pdflatex`/`lualatex` がある環境では PDF 生成も対象にする(`backend/tests/test_nuts_calc_tex.py:16-23`)。旧 ReportLab CLI(`nuts_calc.py`)向けのテスト(`test_nuts_calc_init.py`/`test_nuts_calc_data.py`/`test_nuts_calc_cli.py`/`conftest.py`)は issue #232 での削除に伴い、対象ファイルごと削除した。
 - Flask は test client(`backend/tests/test_web_backend_app.py`)とレンダラー名解決(`backend/tests/test_renderer_config.py`。issue #297 で `test_web_backend_renderers.py` からリネーム、`build_command` テストは同 issue で削除)をモジュールレベルで検証する。
 - `frontend/web` は Node.js 組み込み `node:test` でプリセットデータモデル、詳細画面の純粋ヘルパー、Vite 設定を検証する。DOMやブラウザE2Eは対象外である。

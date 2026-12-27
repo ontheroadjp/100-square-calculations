@@ -6,7 +6,7 @@
 
 ## 技術スタック
 
-CI 定義・パッケージ定義(lock file 等)は Python 側に存在しないため、実装コードと README から直接確認した事実を記載する。
+パッケージ定義(lock file 等)は Python 側に存在しないため、実装コードと README から直接確認した事実を記載する。
 
 | 項目 | 内容 | 根拠 |
 |---|---|---|
@@ -64,6 +64,6 @@ React・i18n ライブラリを使わず(日本語のみ対応)、HTML/CSS(Sass)
 
 ## 未確認事項
 
-- CI/CD: `.github/workflows` 等の定義は存在しない(`find .github -type f` で確認済み)。
+- PR では `.github/workflows/ci-gate.yml` が実行される。登録ジョブは0件で、製品テストはローカルで実行する。
 - Web UI の実運用(本番デプロイ)構成: README には開発サーバーの起動手順と frontend build だけがあり、本番デプロイ手順はない。
 - Python/Node 単体テストは Flask とブラウザを実プロセスで接続する結合テストを含まない。ブラウザ DOM 描画も未テストで、frontend の3テストは純粋なプリセット/レイアウト関数と Vite 設定だけを対象とする([[../L2_development/test]])。
