@@ -1,6 +1,6 @@
 # Operation Model
 
-CI 定義が存在しないため(`.github/workflows` 等なし、確認済み)、以下は `README.md`/`README_ja.md` および `backend/factory.sh`/`backend/nuts_calc_tex.py`/`frontend/` の実装から逆引きした手順である。issue #88 でリポジトリを `backend/` + `frontend/{spa,web}` に再編したため、CLI/Flask 関連のコマンドはすべて `backend/` ディレクトリ内での実行が前提になっている。
+PR の `ci-gate` は登録0件のため、以下は `README.md`/`README_ja.md` および `backend/factory.sh`/`backend/nuts_calc_tex.py`/`frontend/` の実装から逆引きした手順である。issue #88 でリポジトリを `backend/` + `frontend/{spa,web}` に再編したため、CLI/Flask 関連のコマンドはすべて `backend/` ディレクトリ内での実行が前提になっている。
 
 ## CLI: セットアップと実行
 

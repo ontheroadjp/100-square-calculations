@@ -2,7 +2,7 @@
 
 ## 目的・役割
 
-`backend/` 配下の Python テストスイート(pytest)の設定ファイル。CI が存在しないため、このスイートのローカル実行が唯一の品質ゲートである(`docs/L2_development/test.md`)。
+`backend/` 配下の Python テストスイート(pytest)の設定ファイル。PR のゲートには未登録のため、ローカルで実行する(`docs/L2_development/test.md`)。
 
 ## 動作の概要
 
