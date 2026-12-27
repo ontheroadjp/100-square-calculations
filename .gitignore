@@ -55,3 +55,12 @@ build/
 # Web Frontend
 frontend/web/node_modules/
 frontend/web/dist/
+# core-toolkit-for-claude (install.sh)
+.codex/commands/
+.codex/hooks/
+.codex/scripts/
+.codex/skills/
+.codex/templates/
+.codex/playbooks/
+.codex/principles/
+.codex/hooks.json
