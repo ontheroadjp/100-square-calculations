@@ -64,3 +64,4 @@ frontend/web/dist/
 .codex/playbooks/
 .codex/principles/
 .codex/hooks.json
+.toolkit
